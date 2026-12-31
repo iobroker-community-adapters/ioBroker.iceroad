@@ -104,7 +104,7 @@ If the adapter displays the status "Ice" or "Maybe ice", it is possible to be no
 The MIT License (MIT)
 
 
-Copyright (c) 2025-2026 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
+Copyright (c) 2025-2027 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
 Copyright (c) 2023 Patrick Walther walther-patrick@gmx.net
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
